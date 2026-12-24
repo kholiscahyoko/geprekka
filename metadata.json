@@ -1,0 +1,6 @@
+{
+  "name": "geprekka",
+  "description": "Jadwal KRL Commuter Line Jabodetabek cepat, offline-first, dilengkapi Geprek-ometer kepadatan gerbong, posisi pintu keluar, dan panduan transit Manggarai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

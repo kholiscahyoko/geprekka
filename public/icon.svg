@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#D92B2B" />
+  <g transform="translate(0, 4)">
+    <!-- Plump Si Geprek silhouette -->
+    <path d="M64 31 C45 31, 33 48, 33 69 C33 89, 46 99, 64 99 C82 99, 95 89, 95 69 C95 48, 83 31, 64 31 Z" fill="#FFFBF2" stroke="#1C1917" stroke-width="4.5" />
+    <!-- Red comb -->
+    <path d="M52 33 C50 22, 59 18, 63 26 C67 17, 77 21, 74 30 C79 27, 83 33, 77 37 C69 34, 59 34, 52 33 Z" fill="#D92B2B" stroke="#1C1917" stroke-width="3.8" stroke-linejoin="round" />
+    <!-- Eyes -->
+    <circle cx="52" cy="54" r="3.6" fill="#1C1917" />
+    <circle cx="76" cy="54" r="3.6" fill="#1C1917" />
+    <!-- Blush -->
+    <ellipse cx="45" cy="61" rx="4.5" ry="2.4" fill="#FCA5A5" />
+    <ellipse cx="83" cy="61" rx="4.5" ry="2.4" fill="#FCA5A5" />
+    <!-- Wattle -->
+    <path d="M60 66 C58 74, 64 76, 64 70 C64 76, 70 74, 68 66 Z" fill="#D92B2B" stroke="#1C1917" stroke-width="2.6" stroke-linejoin="round" />
+    <!-- Beak -->
+    <path d="M56 60 Q64 54 72 60 Q64 67 56 60 Z" fill="#F59E0B" stroke="#1C1917" stroke-width="3" stroke-linejoin="round" />
+    <!-- Feet -->
+    <path d="M53 98 L53 107 M48 108 L53 107 L58 109 M75 98 L75 107 M70 109 L75 107 L80 108" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

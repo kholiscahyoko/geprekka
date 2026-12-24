@@ -1,0 +1,636 @@
+{
+  "version": "1.0.0",
+  "scope": "KRL_COMMUTER_LINE_JABODETABEK_OFFLINE",
+  "timezone": "Asia/Jakarta",
+  "levels": {
+    "1": {
+      "stateKey": "DENSITY_1_SEPI",
+      "label": "Sepi",
+      "shortLabel": "Sepi",
+      "seatChance": "Kursi banyak kosong",
+      "loadPercent": "0–25%",
+      "advice": "Santai pilih kursi favorit, cocok buat rebahan ringan atau minum es teh."
+    },
+    "2": {
+      "stateKey": "DENSITY_2_LONGGAR",
+      "label": "Okay",
+      "shortLabel": "Okay",
+      "seatChance": "Masih dapat duduk / berdiri lega",
+      "loadPercent": "25–50%",
+      "advice": "Masih nyaman berdiri tanpa desak-desakan, peluang duduk cukup besar."
+    },
+    "3": {
+      "stateKey": "DENSITY_3_SEDANG",
+      "label": "Ramai",
+      "shortLabel": "Ramai",
+      "seatChance": "Kursi penuh, berdiri nyaman",
+      "loadPercent": "50–75%",
+      "advice": "Taruh tas di depan, pegang handgrip, hindari berdiri tepat di depan pintu."
+    },
+    "4": {
+      "stateKey": "DENSITY_4_PADAT",
+      "label": "Padat",
+      "shortLabel": "Padat",
+      "seatChance": "Berdiri rapat, bahu bersentuhan",
+      "loadPercent": "75–95%",
+      "advice": "Pilih gerbong tengah (gerbong 4–7) yang biasanya lebih longgar dibanding ujung."
+    },
+    "5": {
+      "stateKey": "DENSITY_5_GEPREK",
+      "label": "Geprek",
+      "shortLabel": "Geprek",
+      "seatChance": "Penuh maksimal, susah gerak",
+      "loadPercent": "95–120%",
+      "advice": "Mode bertahan hidup! Siapkan posisi dekat pintu 2 stasiun sebelum turun."
+    }
+  },
+  "timeBuckets": [
+    {
+      "id": "OFF_HOURS",
+      "label": "00:00–04:00",
+      "shortLabel": "00–04",
+      "startMin": 0,
+      "endMin": 240,
+      "isOperational": false
+    },
+    {
+      "id": "EARLY_BIRD",
+      "label": "04:00–05:30",
+      "shortLabel": "04:00",
+      "startMin": 240,
+      "endMin": 330,
+      "isOperational": true
+    },
+    {
+      "id": "MORNING_BUILDUP",
+      "label": "05:30–06:30",
+      "shortLabel": "05:30",
+      "startMin": 330,
+      "endMin": 390,
+      "isOperational": true
+    },
+    {
+      "id": "MORNING_PEAK_CORE",
+      "label": "06:30–08:30",
+      "shortLabel": "06:30",
+      "startMin": 390,
+      "endMin": 510,
+      "isOperational": true
+    },
+    {
+      "id": "MORNING_TAIL",
+      "label": "08:30–09:30",
+      "shortLabel": "08:30",
+      "startMin": 510,
+      "endMin": 570,
+      "isOperational": true
+    },
+    {
+      "id": "MIDDAY_LULL",
+      "label": "09:30–11:30",
+      "shortLabel": "09:30",
+      "startMin": 570,
+      "endMin": 690,
+      "isOperational": true
+    },
+    {
+      "id": "LUNCH_STEADY",
+      "label": "11:30–14:00",
+      "shortLabel": "11:30",
+      "startMin": 690,
+      "endMin": 840,
+      "isOperational": true
+    },
+    {
+      "id": "AFTERNOON_PRE_PEAK",
+      "label": "14:00–16:00",
+      "shortLabel": "14:00",
+      "startMin": 840,
+      "endMin": 960,
+      "isOperational": true
+    },
+    {
+      "id": "EVENING_BUILDUP",
+      "label": "16:00–17:00",
+      "shortLabel": "16:00",
+      "startMin": 960,
+      "endMin": 1020,
+      "isOperational": true
+    },
+    {
+      "id": "EVENING_PEAK_CORE",
+      "label": "17:00–19:30",
+      "shortLabel": "17:00",
+      "startMin": 1020,
+      "endMin": 1170,
+      "isOperational": true
+    },
+    {
+      "id": "EVENING_TAIL",
+      "label": "19:30–21:00",
+      "shortLabel": "19:30",
+      "startMin": 1170,
+      "endMin": 1260,
+      "isOperational": true
+    },
+    {
+      "id": "LATE_NIGHT",
+      "label": "21:00–24:00",
+      "shortLabel": "21:00",
+      "startMin": 1260,
+      "endMin": 1440,
+      "isOperational": true
+    }
+  ],
+  "lineProfiles": {
+    "B": {
+      "name": "Commuter Line Bogor",
+      "inboundLabel": "Arah Jakarta Kota / Manggarai",
+      "outboundLabel": "Arah Depok / Bogor / Nambo",
+      "WEEKDAY": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 2,
+          "MORNING_BUILDUP": 4,
+          "MORNING_PEAK_CORE": 5,
+          "MORNING_TAIL": 4,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 4,
+          "EVENING_PEAK_CORE": 5,
+          "EVENING_TAIL": 4,
+          "LATE_NIGHT": 2
+        }
+      },
+      "WEEKEND": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 4,
+          "EVENING_BUILDUP": 4,
+          "EVENING_PEAK_CORE": 4,
+          "EVENING_TAIL": 3,
+          "LATE_NIGHT": 2
+        }
+      }
+    },
+    "C": {
+      "name": "Commuter Line Cikarang",
+      "inboundLabel": "Arah Sudirman / Tanah Abang / KPB",
+      "outboundLabel": "Arah Bekasi / Cikarang",
+      "WEEKDAY": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 2,
+          "MORNING_BUILDUP": 4,
+          "MORNING_PEAK_CORE": 5,
+          "MORNING_TAIL": 4,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 4,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 4,
+          "EVENING_PEAK_CORE": 5,
+          "EVENING_TAIL": 4,
+          "LATE_NIGHT": 2
+        }
+      },
+      "WEEKEND": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 4,
+          "EVENING_TAIL": 3,
+          "LATE_NIGHT": 2
+        }
+      }
+    },
+    "R": {
+      "name": "Commuter Line Rangkasbitung",
+      "inboundLabel": "Arah Kebayoran / Tanah Abang",
+      "outboundLabel": "Arah Serpong / Parung Panjang / Rangkasbitung",
+      "WEEKDAY": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 2,
+          "MORNING_BUILDUP": 4,
+          "MORNING_PEAK_CORE": 5,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 4,
+          "EVENING_PEAK_CORE": 5,
+          "EVENING_TAIL": 4,
+          "LATE_NIGHT": 2
+        }
+      },
+      "WEEKEND": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 4,
+          "MIDDAY_LULL": 4,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 4,
+          "EVENING_BUILDUP": 4,
+          "EVENING_PEAK_CORE": 4,
+          "EVENING_TAIL": 3,
+          "LATE_NIGHT": 2
+        }
+      }
+    },
+    "T": {
+      "name": "Commuter Line Tangerang",
+      "inboundLabel": "Arah Pesing / Duri",
+      "outboundLabel": "Arah Rawa Buaya / Tangerang",
+      "WEEKDAY": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 2,
+          "MORNING_BUILDUP": 3,
+          "MORNING_PEAK_CORE": 4,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 2,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 4,
+          "EVENING_TAIL": 3,
+          "LATE_NIGHT": 1
+        }
+      },
+      "WEEKEND": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 2,
+          "EVENING_PEAK_CORE": 2,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 3,
+          "AFTERNOON_PRE_PEAK": 3,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        }
+      }
+    },
+    "TP": {
+      "name": "Commuter Line Tanjung Priok",
+      "inboundLabel": "Arah Jakarta Kota",
+      "outboundLabel": "Arah Ancol / Tanjung Priok",
+      "WEEKDAY": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 3,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 1,
+          "LUNCH_STEADY": 1,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 2,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 2,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 1,
+          "LUNCH_STEADY": 1,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 2,
+          "EVENING_PEAK_CORE": 3,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        }
+      },
+      "WEEKEND": {
+        "INBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 2,
+          "MIDDAY_LULL": 2,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 3,
+          "EVENING_PEAK_CORE": 2,
+          "EVENING_TAIL": 2,
+          "LATE_NIGHT": 1
+        },
+        "OUTBOUND": {
+          "OFF_HOURS": 1,
+          "EARLY_BIRD": 1,
+          "MORNING_BUILDUP": 1,
+          "MORNING_PEAK_CORE": 2,
+          "MORNING_TAIL": 3,
+          "MIDDAY_LULL": 3,
+          "LUNCH_STEADY": 2,
+          "AFTERNOON_PRE_PEAK": 2,
+          "EVENING_BUILDUP": 2,
+          "EVENING_PEAK_CORE": 2,
+          "EVENING_TAIL": 1,
+          "LATE_NIGHT": 1
+        }
+      }
+    }
+  },
+  "stationModifiers": {
+    "MRI": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "MAJOR_HUB",
+      "note": "Titik pertemuan utama Bogor & Cikarang — antrean eskalator & peron 10–12 padat saat jam sibuk."
+    },
+    "THB": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "MAJOR_HUB",
+      "note": "Hub Rangkasbitung ↔ Cikarang & pasar grosir — ramai pekerja pagi/sore dan pengunjung siang."
+    },
+    "SUD": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Jantung perkantoran Sudirman–Thamrin — lonjakan besar naik kereta pukul 17:00–19:30 WIB."
+    },
+    "SUDB": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Akses Dukuh Atas — gelombang pekerja sore hari menuju Bekasi & Manggarai."
+    },
+    "DU": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "MAJOR_HUB",
+      "note": "Hub transit Tangerang ↔ Cikarang — peron 5 sering membludak saat kereta tiba bersamaan."
+    },
+    "KPB": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "MAJOR_HUB",
+      "note": "Stasiun transit dua lantai (atas/bawah) — cek papan peron sebelum pindah kereta."
+    },
+    "JAKK": {
+      "delta": 0,
+      "peakDelta": 0,
+      "category": "TERMINUS",
+      "note": "Stasiun terminus Jakarta Kota — peluang dapat kursi duduk jauh lebih besar saat naik dari sini."
+    },
+    "CTA": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "BOTTLENECK",
+      "note": "Simpul pertemuan cabang Bogor & Nambo — gerbong pagi arah Jakarta biasanya sudah penuh total."
+    },
+    "DPB": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "BOTTLENECK",
+      "note": "Salah satu volume naik tertinggi di Lintas Bogor — kereta berangkat dari Depok sering jadi penyelamat kursi."
+    },
+    "DP": {
+      "delta": 0,
+      "peakDelta": 0,
+      "category": "ORIGIN_RELIEF",
+      "note": "Ada beberapa KA keberangkatan awal dari Depok — peluang duduk lebih baik dibanding stasiun sesudahnya."
+    },
+    "BOO": {
+      "delta": -1,
+      "peakDelta": 0,
+      "category": "TERMINUS",
+      "note": "Stasiun ujung Bogor — datang 10 menit lebih awal bisa dapat kursi duduk."
+    },
+    "BKS": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "BOTTLENECK",
+      "note": "Volume komuter Bekasi tinggi sejak pukul 06:00 WIB; kereta awal dari Bekasi lebih lega."
+    },
+    "CKR": {
+      "delta": -1,
+      "peakDelta": 0,
+      "category": "TERMINUS",
+      "note": "Stasiun terminus Cikarang — nyaman untuk memilih kursi sebelum gerbong terisi di Tambun–Bekasi."
+    },
+    "JNG": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "HUB_EDGE",
+      "note": "Percabangan jalur Cikarang via Pasar Senen & via Manggarai — padat saat jam berangkat & pulang."
+    },
+    "KBY": {
+      "delta": 1,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Titik naik utama arah Serpong/Rangkasbitung sore hari — antre di ujung peron agar lebih cepat naik."
+    },
+    "PDJ": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "BOTTLENECK",
+      "note": "Stasiun pemukiman padat Bintaro — pagi hari arah Tanah Abang sering sudah masuk level 4–5."
+    },
+    "SRP": {
+      "delta": 0,
+      "peakDelta": 0,
+      "category": "ORIGIN_RELIEF",
+      "note": "Sebagian kereta Rangkasbitung berangkat awal dari Serpong — peluang duduk lebih tinggi."
+    },
+    "RWB": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "BOTTLENECK",
+      "note": "Volume naik tinggi dari kawasan BSD — puncak terpadat pukul 06:45–08:15 WIB."
+    },
+    "TGS": {
+      "delta": -1,
+      "peakDelta": 0,
+      "category": "OUTER_SUBURB",
+      "note": "Stasiun ujung barat — kursi pagi masih relatif tersedia sebelum memasuki Parung Panjang–Serpong."
+    },
+    "RK": {
+      "delta": -1,
+      "peakDelta": 0,
+      "category": "TERMINUS",
+      "note": "Stasiun terminus Rangkasbitung — kursi masih melimpah untuk perjalanan jarak jauh."
+    },
+    "TNG": {
+      "delta": -1,
+      "peakDelta": 0,
+      "category": "TERMINUS",
+      "note": "Stasiun terminus Tangerang — datang sedikit lebih awal masih mudah dapat kursi duduk."
+    },
+    "RW": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "BOTTLENECK",
+      "note": "Titik naik padat arah Duri pada jam berangkat kantor."
+    },
+    "TEB": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Akses perkantoran Tebet–Kasablanka — antrean peron arah Bogor memuncak pukul 17:15–19:00."
+    },
+    "CW": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Intermoda Cawang — ramai pekerja naik-turun pagi dan sore hari."
+    },
+    "GDD": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Pusat perkantoran Menteng–Thamrin — sore hari gerbong arah Bogor sudah padat sejak Gondangdia."
+    },
+    "JU": {
+      "delta": 0,
+      "peakDelta": 1,
+      "category": "CBD_CORE",
+      "note": "Stasiun Juanda — ramai pekerja kantor dan penumpang sore arah Bogor."
+    },
+    "TPK": {
+      "delta": -1,
+      "peakDelta": 0,
+      "category": "TERMINUS",
+      "note": "Lintas Tanjung Priok umumnya relatif longgar dibanding lintas lain."
+    }
+  }
+}
